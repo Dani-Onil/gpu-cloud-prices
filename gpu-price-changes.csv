@@ -42,3 +42,45 @@ check_date,effective_date,provider,provider_slug,gpu,from_usd_per_gpu_hour,to_us
 2026-11-16,2026-12-01,Crusoe,crusoe,B300,8.96,9.9,https://www.crusoe.ai/cloud/pricing,Announced on the pricing page
 2026-11-16,2026-12-01,Crusoe,crusoe,H100 SXM,3.9,4.5,https://www.crusoe.ai/cloud/pricing,HGX H100; announced on the pricing page
 2026-11-16,2026-12-01,Crusoe,crusoe,H200,4.29,5.4,https://www.crusoe.ai/cloud/pricing,Announced on the pricing page
+2026-12-07,2026-12-03,Runpod,runpod,B200,7.99,8.99,https://www.runpod.io/pricing,"Secure Cloud Pod; page dated December 3, 2026"
+2026-12-07,2026-12-03,Runpod,runpod,B300,8.99,9.29,https://www.runpod.io/pricing,"Secure Cloud Pod; page dated December 3, 2026"
+2026-12-07,2026-12-07,CoreWeave,coreweave,B200,8.6,14.38,https://www.coreweave.com/pricing,Per GPU on an 8-GPU instance
+2026-12-07,2026-12-07,CoreWeave,coreweave,B300,,18.8,https://www.coreweave.com/pricing,Per GPU on an 8-GPU instance ($150.40/hr); first published price
+2026-12-07,2026-12-07,CoreWeave,coreweave,GB200 NVL72,10.5,13.77,https://www.coreweave.com/pricing,Per GPU on a 4-GPU instance
+2026-12-07,2026-12-07,CoreWeave,coreweave,H100 SXM,6.155,8.07,https://www.coreweave.com/pricing,Per GPU on an 8-GPU HGX H100 instance
+2026-12-07,2026-12-07,CoreWeave,coreweave,H200,6.305,8.14,https://www.coreweave.com/pricing,Per GPU on an 8-GPU instance
+2026-12-07,2026-12-07,Hyperstack,hyperstack,B200,6,7,https://www.hyperstack.cloud/gpu-pricing,On-demand
+2026-12-07,2026-12-07,Hyperstack,hyperstack,B300,7.4,10,https://www.hyperstack.cloud/gpu-pricing,On-demand
+2026-12-07,2026-12-07,Hyperstack,hyperstack,H100 PCIe,2.5,2.7,https://www.hyperstack.cloud/gpu-pricing,Listed as NVIDIA H100
+2026-12-07,2026-12-07,Hyperstack,hyperstack,H100 SXM,3.2,3.84,https://www.hyperstack.cloud/gpu-pricing,On-demand
+2026-12-07,2026-12-07,Hyperstack,hyperstack,H200,3.99,5,https://www.hyperstack.cloud/gpu-pricing,"On-demand, H200 SXM"
+2026-12-07,2026-12-07,Massed Compute,massed-compute,H100,2.73,3.1,https://vm.massedcompute.com/pricing,"1x, 80GB"
+2026-12-07,2026-12-07,Massed Compute,massed-compute,H100 NVL,3.11,3.28,https://vm.massedcompute.com/pricing,1x
+2026-12-07,2026-12-07,Massed Compute,massed-compute,H100 SXM,3.14,3.43,https://vm.massedcompute.com/pricing,1x
+2026-12-07,2026-12-07,Massed Compute,massed-compute,H200 NVL,3.62,3.95,https://vm.massedcompute.com/pricing,1x
+2026-12-07,2026-12-07,Verda,verda,B200,9.65,10.44,https://verda.com/pricing,1x instance
+2026-12-07,2026-12-07,Verda,verda,B300,13.18,13.71,https://verda.com/pricing,1x instance
+2026-12-07,2026-12-07,Verda,verda,GB300,15.16,15.77,https://verda.com/pricing,1x instance
+2026-12-07,2026-12-07,Verda,verda,H200,7.113,7.402,https://verda.com/pricing,1x instance
+2026-12-14,2026-12-14,Verda,verda,B300,13.71,13.85,https://verda.com/pricing,1x instance
+2026-12-14,2026-12-14,Verda,verda,GB300,15.77,15.93,https://verda.com/pricing,1x instance; sixth change in a row
+2026-12-14,2026-12-14,Verda,verda,H100 SXM,5.563,5.619,https://verda.com/pricing,1x instance
+2026-12-14,2026-12-14,XGPU Store,xgpu-store,A100 80GB,1.76,1.86,https://xgpu.store/en/,"Prepaid hourly, 1x server; cheapest is now in the US, not Montreal"
+2026-12-21,2026-12-15,Runpod,runpod,A100,2.15,2.63,https://www.runpod.io/pricing,"Instant Cluster, A100 SXM; page says updated December 15, 2026"
+2026-12-21,2026-12-21,CoreWeave,coreweave,A100 80GB,2.7,4.24,https://www.coreweave.com/pricing,Per GPU on an 8-GPU instance ($33.92/hr)
+2026-12-21,2026-12-21,CoreWeave,coreweave,L40,1.25,2.65,https://www.coreweave.com/pricing,Per GPU on an 8-GPU instance ($21.20/hr)
+2026-12-21,2026-12-21,CoreWeave,coreweave,L40S,2.25,3.3,https://www.coreweave.com/pricing,Per GPU on an 8-GPU instance ($26.40/hr)
+2026-12-21,2026-12-21,CoreWeave,coreweave,RTX PRO 6000,2.5,5.42,https://www.coreweave.com/pricing,Per GPU on an 8-GPU High Memory instance ($43.36/hr)
+2026-12-21,2026-12-21,Hyperstack,hyperstack,A100,1.6,1.75,https://www.hyperstack.cloud/gpu-pricing,A100 SXM
+2026-12-21,2026-12-21,Hyperstack,hyperstack,RTX PRO 6000,1.85,2.1,https://www.hyperstack.cloud/gpu-pricing,RTX PRO 6000 SE
+2026-12-21,2026-12-21,Jarvislabs,jarvislabs,B200,,7.99,https://jarvislabs.ai/pricing,"B200 SXM, billed per minute; first published on-demand price"
+2026-12-21,2026-12-21,Lambda,lambda,B300,,9.5,https://lambda.com/pricing,8x B300 SXM6 instance; first published on-demand price
+2026-12-21,2026-12-21,Massed Compute,massed-compute,A100,1.38,1.42,https://vm.massedcompute.com/pricing,"SXM, 1x (8x = $11.36/hr)"
+2026-12-21,2026-12-21,Massed Compute,massed-compute,A100 80GB,1.35,1.39,https://vm.massedcompute.com/pricing,1x
+2026-12-21,2026-12-21,Massed Compute,massed-compute,A30,0.35,0.36,https://vm.massedcompute.com/pricing,
+2026-12-21,2026-12-21,Massed Compute,massed-compute,L40,0.86,0.88,https://vm.massedcompute.com/pricing,
+2026-12-21,2026-12-21,Verda,verda,A100 80GB,2.47,2.584,https://verda.com/pricing,"1x instance, SXM4"
+2026-12-21,2026-12-21,Verda,verda,L40S,2.079,1.958,https://verda.com/pricing,1x instance
+2026-12-21,2026-12-21,Verda,verda,RTX PRO 6000,3.011,3.149,https://verda.com/pricing,1x instance; seventh change in a row
+2026-12-21,2026-12-21,XGPU Store,xgpu-store,A100 80GB,1.86,1.755,https://xgpu.store/en/,Prepaid hourly; cheapest is now per GPU on an 8x server in Omaha (1x from $1.82)
+2026-12-21,2026-12-21,XGPU Store,xgpu-store,RTX A6000,0.67,0.65,https://xgpu.store/en/,Prepaid hourly; cheapest is now a 1x server in Montreal
