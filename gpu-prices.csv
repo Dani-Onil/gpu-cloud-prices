@@ -1,0 +1,186 @@
+provider,provider_slug,gpu,usd_per_gpu_hour,basis,source_url,checked
+CoreWeave,coreweave,GB200 NVL72,13.77,"on-demand, per GPU; $55.08/hr 4-GPU instance",https://www.coreweave.com/pricing,2026-12-28
+CoreWeave,coreweave,B300,18.8,"on-demand, per GPU; $150.40/hr 8-GPU instance",https://www.coreweave.com/pricing,2026-12-28
+CoreWeave,coreweave,B200,14.38,"on-demand, per GPU; $115.04/hr 8-GPU instance",https://www.coreweave.com/pricing,2026-12-28
+CoreWeave,coreweave,H200,8.14,"on-demand, per GPU; $65.12/hr 8-GPU instance",https://www.coreweave.com/pricing,2026-12-28
+CoreWeave,coreweave,H100 SXM,8.07,"on-demand, per GPU; $64.56/hr 8-GPU HGX H100 instance",https://www.coreweave.com/pricing,2026-12-28
+CoreWeave,coreweave,GH200,6.5,"on-demand, 1-GPU instance",https://www.coreweave.com/pricing,2026-12-28
+CoreWeave,coreweave,A100 80GB,4.24,"on-demand, per GPU; $33.92/hr 8-GPU instance",https://www.coreweave.com/pricing,2026-12-28
+CoreWeave,coreweave,RTX PRO 6000,5.42,"on-demand, per GPU; $43.36/hr 8-GPU instance (High Memory); Standard Memory $39.20/hr",https://www.coreweave.com/pricing,2026-12-28
+CoreWeave,coreweave,L40S,3.3,"on-demand, per GPU; $26.40/hr 8-GPU instance",https://www.coreweave.com/pricing,2026-12-28
+CoreWeave,coreweave,L40,2.65,"on-demand, per GPU; $21.20/hr 8-GPU instance",https://www.coreweave.com/pricing,2026-12-28
+Nebius,nebius,B300,9.5,on-demand,https://nebius.com/prices,2026-12-28
+Nebius,nebius,B200,8.5,on-demand,https://nebius.com/prices,2026-12-28
+Nebius,nebius,H200,5.4,on-demand,https://nebius.com/prices,2026-12-28
+Nebius,nebius,H100 SXM,4.5,"on-demand, HGX H100",https://nebius.com/prices,2026-12-28
+Nebius,nebius,RTX PRO 6000,1.8,on-demand,https://nebius.com/prices,2026-12-28
+Nebius,nebius,L40S,1.55,"from, on-demand (Intel CPU host; AMD CPU host from $1.82)",https://nebius.com/prices,2026-12-28
+Lambda,lambda,B300,9.5,"on-demand, 8x B300 SXM6 instance",https://lambda.com/pricing,2026-12-28
+Lambda,lambda,B200,7.69,"on-demand, 8x HGX B200 instance",https://lambda.com/pricing,2026-12-28
+Lambda,lambda,B200,7.99,"on-demand, 1x instance",https://lambda.com/pricing,2026-12-28
+Lambda,lambda,H100 SXM,4.59,"on-demand, 8x HGX H100 instance",https://lambda.com/pricing,2026-12-28
+Lambda,lambda,H100 SXM,4.89,"on-demand, 1x instance",https://lambda.com/pricing,2026-12-28
+Lambda,lambda,H100 PCIe,3.79,"on-demand, 1x instance",https://lambda.com/pricing,2026-12-28
+Lambda,lambda,A100 80GB,3.19,"on-demand, 8x HGX A100 instance",https://lambda.com/pricing,2026-12-28
+Lambda,lambda,GH200,2.59,"on-demand, 1x instance",https://lambda.com/pricing,2026-12-28
+Lambda,lambda,A10,1.29,"on-demand, 1x instance",https://lambda.com/pricing,2026-12-28
+Crusoe,crusoe,B300,9.9,on-demand,https://www.crusoe.ai/cloud/pricing,2026-12-28
+Crusoe,crusoe,B200,8.5,on-demand,https://www.crusoe.ai/cloud/pricing,2026-12-28
+Crusoe,crusoe,H200,5.4,on-demand,https://www.crusoe.ai/cloud/pricing,2026-12-28
+Crusoe,crusoe,H100 SXM,4.5,"on-demand, HGX H100",https://www.crusoe.ai/cloud/pricing,2026-12-28
+Crusoe,crusoe,MI300X,3.45,on-demand,https://www.crusoe.ai/cloud/pricing,2026-12-28
+Crusoe,crusoe,A100 80GB,2.3,"on-demand, SXM",https://www.crusoe.ai/cloud/pricing,2026-12-28
+Crusoe,crusoe,A100 80GB,2,"on-demand, PCIe",https://www.crusoe.ai/cloud/pricing,2026-12-28
+Crusoe,crusoe,L40S,1.5,on-demand,https://www.crusoe.ai/cloud/pricing,2026-12-28
+Together AI,together-ai,B300,11.49,"on-demand GPU cluster, pay as you go",https://www.together.ai/pricing,2026-12-28
+Together AI,together-ai,B200,9.29,"on-demand GPU cluster, pay as you go",https://www.together.ai/pricing,2026-12-28
+Together AI,together-ai,H200,5.99,"on-demand GPU cluster, pay as you go",https://www.together.ai/pricing,2026-12-28
+Together AI,together-ai,H100 SXM,3.99,"on-demand GPU cluster, pay as you go (HGX H100)",https://www.together.ai/pricing,2026-12-28
+Runpod,runpod,B300,9.29,"on-demand Pod, Secure Cloud, billed per second",https://www.runpod.io/pricing,2026-12-28
+Runpod,runpod,B200,8.99,"on-demand Pod, Secure Cloud, billed per second",https://www.runpod.io/pricing,2026-12-28
+Runpod,runpod,H200,6.35,on-demand Instant Cluster (H200 SXM); page lists $6.35/hr without restating the unit,https://www.runpod.io/pricing,2026-12-28
+Runpod,runpod,H200,5.29,"on-demand Pod, Secure Cloud, billed per second",https://www.runpod.io/pricing,2026-12-28
+Runpod,runpod,H100 SXM,4.39,"on-demand Pod, Secure Cloud, billed per second",https://www.runpod.io/pricing,2026-12-28
+Runpod,runpod,H100 NVL,3.19,"on-demand Pod, Secure Cloud, billed per second",https://www.runpod.io/pricing,2026-12-28
+Runpod,runpod,H100 PCIe,2.89,"on-demand Pod, Secure Cloud, billed per second",https://www.runpod.io/pricing,2026-12-28
+Runpod,runpod,B300,11.15,"on-demand Instant Cluster (B300), per GPU",https://www.runpod.io/pricing,2026-12-28
+Runpod,runpod,B200,10.79,"on-demand Instant Cluster (B200), per GPU",https://www.runpod.io/pricing,2026-12-28
+Runpod,runpod,H100 SXM,5.27,"on-demand Instant Cluster (H100 SXM), per GPU",https://www.runpod.io/pricing,2026-12-28
+Runpod,runpod,RTX PRO 6000,2.69,"on-demand Pod, Secure Cloud, billed per second",https://www.runpod.io/pricing,2026-12-28
+Runpod,runpod,A100,2.63,"on-demand Instant Cluster (A100 SXM), per GPU",https://www.runpod.io/pricing,2026-12-28
+Runpod,runpod,A100,2.19,"on-demand Pod, Secure Cloud, SXM",https://www.runpod.io/pricing,2026-12-28
+Runpod,runpod,A100,2.09,"on-demand Pod, Secure Cloud, PCIe",https://www.runpod.io/pricing,2026-12-28
+Runpod,runpod,RTX 5090,1.39,"on-demand Pod, Secure Cloud, billed per second",https://www.runpod.io/pricing,2026-12-28
+Runpod,runpod,L40S,1.09,"on-demand Pod, Secure Cloud, billed per second",https://www.runpod.io/pricing,2026-12-28
+Runpod,runpod,RTX 6000 Ada,1.09,"on-demand Pod, Secure Cloud, billed per second",https://www.runpod.io/pricing,2026-12-28
+Runpod,runpod,RTX 4090,0.89,"on-demand Pod, Secure Cloud, billed per second",https://www.runpod.io/pricing,2026-12-28
+Runpod,runpod,L40,0.82,"on-demand Pod, Secure Cloud, billed per second",https://www.runpod.io/pricing,2026-12-28
+Runpod,runpod,A40,0.59,"on-demand Pod, Secure Cloud, billed per second",https://www.runpod.io/pricing,2026-12-28
+Runpod,runpod,RTX A6000,0.69,"on-demand Pod, Secure Cloud, billed per second",https://www.runpod.io/pricing,2026-12-28
+Runpod,runpod,L4,0.69,"on-demand Pod, Secure Cloud, billed per second",https://www.runpod.io/pricing,2026-12-28
+Runpod,runpod,RTX 3090,0.5,"on-demand Pod, Secure Cloud, billed per second",https://www.runpod.io/pricing,2026-12-28
+Hyperstack,hyperstack,B300,10,"on-demand, billed per minute",https://www.hyperstack.cloud/gpu-pricing,2026-12-28
+Hyperstack,hyperstack,B200,7,"on-demand, billed per minute",https://www.hyperstack.cloud/gpu-pricing,2026-12-28
+Hyperstack,hyperstack,H200,5,"on-demand, H200 SXM",https://www.hyperstack.cloud/gpu-pricing,2026-12-28
+Hyperstack,hyperstack,H100 SXM,3.84,"on-demand, billed per minute",https://www.hyperstack.cloud/gpu-pricing,2026-12-28
+Hyperstack,hyperstack,H100 PCIe,2.7,"on-demand, listed as “NVIDIA H100” (NVLink variant $2.80)",https://www.hyperstack.cloud/gpu-pricing,2026-12-28
+Hyperstack,hyperstack,RTX PRO 6000,2.1,"on-demand, RTX PRO 6000 SE",https://www.hyperstack.cloud/gpu-pricing,2026-12-28
+Hyperstack,hyperstack,A100,1.75,"on-demand, A100 SXM",https://www.hyperstack.cloud/gpu-pricing,2026-12-28
+Hyperstack,hyperstack,L40,1,"on-demand, billed per minute",https://www.hyperstack.cloud/gpu-pricing,2026-12-28
+Verda,verda,GB300,17.42,"on-demand, 1x GB300 instance",https://verda.com/pricing,2026-12-28
+Verda,verda,B300,15.15,"on-demand, 1x instance",https://verda.com/pricing,2026-12-28
+Verda,verda,B200,9.405,"on-demand, 1x instance",https://verda.com/pricing,2026-12-28
+Verda,verda,H200,7.976,"on-demand, 1x instance",https://verda.com/pricing,2026-12-28
+Verda,verda,H100 SXM,5.675,"on-demand, 1x instance",https://verda.com/pricing,2026-12-28
+Verda,verda,RTX PRO 6000,3.147,"on-demand, 1x instance",https://verda.com/pricing,2026-12-28
+Verda,verda,A100 80GB,2.067,"on-demand, 1x instance, SXM4",https://verda.com/pricing,2026-12-28
+Verda,verda,L40S,1.49,"on-demand, 1x instance",https://verda.com/pricing,2026-12-28
+GMI Cloud,gmi-cloud,GB200 NVL72,8,from; page does not say whether on-demand or committed,https://www.gmicloud.ai/en/pricing,2026-12-28
+GMI Cloud,gmi-cloud,B200,5,from; limited availability; on-demand or committed not stated,https://www.gmicloud.ai/en/pricing,2026-12-28
+GMI Cloud,gmi-cloud,H200,3.2,from; on-demand or committed not stated,https://www.gmicloud.ai/en/pricing,2026-12-28
+GMI Cloud,gmi-cloud,H100,2.6,from; form factor and on-demand or committed not stated,https://www.gmicloud.ai/en/pricing,2026-12-28
+Jarvislabs,jarvislabs,B200,7.99,"on-demand, B200 SXM, billed per minute",https://jarvislabs.ai/pricing,2026-12-28
+Jarvislabs,jarvislabs,H200,4.59,"on-demand, H200 SXM, billed per minute (USD rate outside India)",https://jarvislabs.ai/pricing,2026-12-28
+Jarvislabs,jarvislabs,H100 SXM,3.49,"on-demand, billed per minute (USD rate outside India)",https://jarvislabs.ai/pricing,2026-12-28
+Jarvislabs,jarvislabs,RTX PRO 6000,2.19,"on-demand, billed per minute",https://jarvislabs.ai/pricing,2026-12-28
+Jarvislabs,jarvislabs,A100 80GB,1.49,"on-demand, billed per minute",https://jarvislabs.ai/pricing,2026-12-28
+Jarvislabs,jarvislabs,A100 40GB,0.89,"on-demand, billed per minute",https://jarvislabs.ai/pricing,2026-12-28
+Jarvislabs,jarvislabs,L4,0.44,"on-demand, billed per minute",https://jarvislabs.ai/pricing,2026-12-28
+Jarvislabs,jarvislabs,A30,0.41,"on-demand, billed per minute",https://jarvislabs.ai/pricing,2026-12-28
+DigitalOcean,digitalocean,H200,4.47,"on-demand GPU Droplet (1x or 8x), billed per second",https://www.digitalocean.com/pricing/gpu-droplets,2026-12-28
+DigitalOcean,digitalocean,H100 SXM,4.41,"on-demand GPU Droplet (1x or 8x), billed per second",https://www.digitalocean.com/pricing/gpu-droplets,2026-12-28
+DigitalOcean,digitalocean,MI325X,3.8,"on-demand GPU Droplet (1x or 8x), billed per second",https://www.digitalocean.com/pricing/gpu-droplets,2026-12-28
+DigitalOcean,digitalocean,MI300X,2.59,"on-demand GPU Droplet (1x or 8x), billed per second",https://www.digitalocean.com/pricing/gpu-droplets,2026-12-28
+DigitalOcean,digitalocean,L40S,1.57,"on-demand GPU Droplet (1x), billed per second",https://www.digitalocean.com/pricing/gpu-droplets,2026-12-28
+DigitalOcean,digitalocean,RTX 6000 Ada,1.57,"on-demand GPU Droplet (1x), billed per second",https://www.digitalocean.com/pricing/gpu-droplets,2026-12-28
+DigitalOcean,digitalocean,RTX 4000 Ada,0.76,"on-demand GPU Droplet (1x), billed per second",https://www.digitalocean.com/pricing/gpu-droplets,2026-12-28
+Vultr,vultr,B200,8.49,"on-demand list rate, per GPU; $67.92/hr 8-GPU plan (public plans API); 0 deployable locations at check",https://api.vultr.com/v2/plans-metal?per_page=500,2026-12-28
+Vultr,vultr,MI325X,4.65,"on-demand list rate, per GPU; $37.20/hr 8-GPU plan (public plans API); 0 deployable locations at check",https://api.vultr.com/v2/plans-metal?per_page=500,2026-12-28
+Vultr,vultr,MI300X,3.85,"on-demand list rate, per GPU; $30.80/hr 8-GPU bare metal (public plans API); 0 deployable locations at check",https://api.vultr.com/v2/plans-metal?per_page=500,2026-12-28
+Vultr,vultr,H100 SXM,4.45,"on-demand list rate, per GPU; $35.60/hr 8-GPU HGX H100 plan (public plans API); 0 deployable locations at check",https://api.vultr.com/v2/plans-metal?per_page=500,2026-12-28
+Vultr,vultr,A100,2.8,"on-demand list rate, per GPU; $22.40/hr 8-GPU bare metal (public plans API); 0 deployable locations at check",https://api.vultr.com/v2/plans-metal?per_page=500,2026-12-28
+Vultr,vultr,MI355X,7.19,"on-demand list rate, per GPU; $57.52/hr 8-GPU plan (public plans API); 0 deployable locations at check",https://api.vultr.com/v2/plans-metal?per_page=500,2026-12-28
+Vultr,vultr,GH200,1.99,"on-demand list rate, 1x bare metal (public plans API); 0 deployable locations at check",https://api.vultr.com/v2/plans-metal?per_page=500,2026-12-28
+Vultr,vultr,L40S,1.671,"on-demand list rate, 1x Cloud GPU instance (public plans API); 0 deployable locations at check",https://api.vultr.com/v2/plans?type=all&per_page=500,2026-12-28
+Voltage Park (Lightning AI),voltage-park,H100 SXM,1.99,"from; “starting at” figure in the pricing FAQ, no contract; plan cards say contact for pricing",https://www.voltagepark.com/pricing,2026-12-28
+Denvr Dataworks,denvr-dataworks,GH200,3.87,"on-demand, 1x, 400G InfiniBand",https://www.denvr.com/pricing,2026-12-28
+Denvr Dataworks,denvr-dataworks,H100 SXM,3,"on-demand, per GPU on 8x node, 3200G InfiniBand, billed per minute",https://www.denvr.com/pricing,2026-12-28
+Denvr Dataworks,denvr-dataworks,A100 80GB,2,"on-demand, SXM, per GPU on 8x node, 1600G InfiniBand",https://www.denvr.com/pricing,2026-12-28
+Denvr Dataworks,denvr-dataworks,A100 40GB,1.5,"on-demand, SXM, per GPU on 8x node, 800G InfiniBand",https://www.denvr.com/pricing,2026-12-28
+Denvr Dataworks,denvr-dataworks,A100 40GB,1.5,"on-demand, PCIe, 4x",https://www.denvr.com/pricing,2026-12-28
+Denvr Dataworks,denvr-dataworks,Gaudi 2,2,"on-demand, 8x",https://www.denvr.com/pricing,2026-12-28
+Denvr Dataworks,denvr-dataworks,A40,0.65,"on-demand, 4x",https://www.denvr.com/pricing,2026-12-28
+Massed Compute,massed-compute,H200 NVL,3.95,"on-demand, 1x (4x/8x NVLink configs also $3.95 per GPU)",https://vm.massedcompute.com/pricing,2026-12-28
+Massed Compute,massed-compute,H100 SXM,3.43,"on-demand, 1x (8x = $27.44/hr)",https://vm.massedcompute.com/pricing,2026-12-28
+Massed Compute,massed-compute,H100 NVL,3.28,"on-demand, 1x",https://vm.massedcompute.com/pricing,2026-12-28
+Massed Compute,massed-compute,H100,3.1,"on-demand, 1x, 80GB, form factor not stated",https://vm.massedcompute.com/pricing,2026-12-28
+Massed Compute,massed-compute,RTX PRO 6000,2.19,on-demand,https://vm.massedcompute.com/pricing,2026-12-28
+Massed Compute,massed-compute,A100,1.42,"on-demand, SXM, 1x (8x = $11.36/hr)",https://vm.massedcompute.com/pricing,2026-12-28
+Massed Compute,massed-compute,A100 80GB,1.39,"on-demand, 1x",https://vm.massedcompute.com/pricing,2026-12-28
+Massed Compute,massed-compute,L40S,0.97,on-demand,https://vm.massedcompute.com/pricing,2026-12-28
+Massed Compute,massed-compute,RTX PRO 4500,0.92,on-demand,https://vm.massedcompute.com/pricing,2026-12-28
+Massed Compute,massed-compute,L40,0.88,on-demand,https://vm.massedcompute.com/pricing,2026-12-28
+Massed Compute,massed-compute,RTX 6000 Ada,0.79,on-demand,https://vm.massedcompute.com/pricing,2026-12-28
+Massed Compute,massed-compute,RTX A6000,0.57,on-demand,https://vm.massedcompute.com/pricing,2026-12-28
+Massed Compute,massed-compute,A30,0.36,on-demand,https://vm.massedcompute.com/pricing,2026-12-28
+Apidly,apidly,B300,19.77,"from, live catalog price, 1x server, disk billed separately (interruptible from $16.14)",https://apidly.com/gpu/b300,2026-12-28
+Apidly,apidly,B200,16.13,"from, live catalog price, 1x server, disk billed separately",https://apidly.com/gpu/b200,2026-12-28
+Apidly,apidly,H200,7.44,"from, live catalog price, 1x server, disk billed separately (interruptible from $5.89)",https://apidly.com/gpu/h200,2026-12-28
+Apidly,apidly,H200 NVL,7.1,"from, live catalog price, 1x server, disk billed separately (interruptible from $2.93)",https://apidly.com/gpu/h200-nvl,2026-12-28
+Apidly,apidly,H100 SXM,3.42,"from, live catalog price, 1x server, disk billed separately",https://apidly.com/gpu/h100-sxm,2026-12-28
+Apidly,apidly,H100 PCIe,5.09,"from, live catalog price, 1x server, disk billed separately (interruptible from $4.02)",https://apidly.com/gpu/h100-pcie,2026-12-28
+Apidly,apidly,RTX PRO 6000,2.75,"from, live catalog price, server edition, 1x, disk billed separately (interruptible from $1.81)",https://apidly.com/gpu/rtx-pro-6000-server,2026-12-28
+Apidly,apidly,A100 80GB,2.18,"from, live catalog price, PCIe, 1x, disk billed separately (SXM4 from $2.43)",https://apidly.com/gpu/a100-pcie,2026-12-28
+Apidly,apidly,A100 40GB,1.26,"from, live catalog price, PCIe, 1x, disk billed separately (SXM4 from $1.40)",https://apidly.com/gpu/a100-pcie,2026-12-28
+Apidly,apidly,L40S,1.64,"from, live catalog price, 1x, disk billed separately (interruptible from $1.33)",https://apidly.com/gpu/l40s,2026-12-28
+Apidly,apidly,RTX 5090,1.27,"from, live catalog price, 1x, disk billed separately (interruptible from $0.56)",https://apidly.com/gpu/rtx-5090,2026-12-28
+Apidly,apidly,RTX 4090,0.785,"from, live catalog price, 1x, disk billed separately (interruptible from $0.66)",https://apidly.com/gpu/rtx-4090,2026-12-28
+Sidehop,sidehop,B300,11.39,"on-demand, billed per second, 8x machines only ($91.12/hr)",https://sidehop.com/pricing/,2026-12-28
+Sidehop,sidehop,H200,5.39,"on-demand, billed per second, 1x to 8x; SXM or NVL depending on the machine",https://sidehop.com/pricing/,2026-12-28
+Sidehop,sidehop,H100,3.49,"on-demand, billed per second, 1x to 8x; SXM or PCIe depending on the machine",https://sidehop.com/pricing/,2026-12-28
+Sidehop,sidehop,RTX PRO 6000,2.19,"on-demand, billed per second, 1x to 8x",https://sidehop.com/pricing/,2026-12-28
+Sidehop,sidehop,A100 80GB,1.69,"on-demand, billed per second, 1x to 8x",https://sidehop.com/pricing/,2026-12-28
+Sidehop,sidehop,RTX 4090,0.69,"on-demand, billed per second, 1x to 8x",https://sidehop.com/pricing/,2026-12-28
+Prime Intellect,prime-intellect,B300,6.64,"marketplace, on-demand price shown on compute page; offers vary by provider",https://www.primeintellect.ai/compute,2026-12-28
+Prime Intellect,prime-intellect,H200,5.48,"marketplace, on-demand price shown on compute page; offers vary by provider",https://www.primeintellect.ai/compute,2026-12-28
+Prime Intellect,prime-intellect,H100,3.5,"marketplace, on-demand price shown on compute page; form factor not stated",https://www.primeintellect.ai/compute,2026-12-28
+Vast.ai,vast-ai,GB200,9.38,"marketplace, lowest live offer (median $9.38)",https://vast.ai/pricing,2026-12-28
+Vast.ai,vast-ai,B300,5.19,"marketplace, lowest live offer (median $8.76)",https://vast.ai/pricing,2026-12-28
+Vast.ai,vast-ai,B200,6.24,"marketplace, lowest live offer (median $7.50)",https://vast.ai/pricing,2026-12-28
+Vast.ai,vast-ai,H200,3.29,"marketplace, lowest live offer (median $3.95)",https://vast.ai/pricing,2026-12-28
+Vast.ai,vast-ai,H200 NVL,3,"marketplace, lowest live offer (median $3.53)",https://vast.ai/pricing,2026-12-28
+Vast.ai,vast-ai,H100 NVL,2.33,"marketplace, lowest live offer (median $2.83)",https://vast.ai/pricing,2026-12-28
+Vast.ai,vast-ai,H100 PCIe,0.76,"marketplace, lowest live offer (median $2.67)",https://vast.ai/pricing,2026-12-28
+Vast.ai,vast-ai,H100 SXM,2,"marketplace, lowest live offer (median $2.00)",https://vast.ai/pricing,2026-12-28
+Vast.ai,vast-ai,RTX PRO 6000,1.07,"marketplace, lowest live offer, server edition (median $1.53)",https://vast.ai/pricing,2026-12-28
+Vast.ai,vast-ai,L40S,0.47,"marketplace, lowest live offer (median $0.64)",https://vast.ai/pricing,2026-12-28
+Vast.ai,vast-ai,RTX 5090,0.39,"marketplace, lowest live offer (median $0.64)",https://vast.ai/pricing,2026-12-28
+Vast.ai,vast-ai,A100 80GB,0.4,"marketplace, lowest live offer, SXM4 (median $0.79)",https://vast.ai/pricing,2026-12-28
+Vast.ai,vast-ai,A100 80GB,0.19,"marketplace, lowest live offer, PCIe (median $0.80)",https://vast.ai/pricing,2026-12-28
+Vast.ai,vast-ai,RTX 4090,0.07,"marketplace, lowest live offer (median $0.44)",https://vast.ai/pricing,2026-12-28
+XGPU Store,xgpu-store,B300,11.7,"marketplace catalog, prepaid hourly, per GPU on an 8x server ($93.60/hr; 1x from $17.00)",https://xgpu.store/en/,2026-12-28
+XGPU Store,xgpu-store,B200,13.16,"marketplace catalog, prepaid hourly, 1x server",https://xgpu.store/en/,2026-12-28
+XGPU Store,xgpu-store,H200,5.2,"marketplace catalog, prepaid hourly, per GPU on an 8x server ($41.60/hr; 1x from $9.44)",https://xgpu.store/en/,2026-12-28
+XGPU Store,xgpu-store,H100,4.07,"marketplace catalog, prepaid hourly, 1x server, form factor not stated",https://xgpu.store/en/,2026-12-28
+XGPU Store,xgpu-store,RTX PRO 6000,1.757,"marketplace, lowest listed offer, workstation edition ($0.0183 per GB of VRAM per hour)",https://xgpu.store/gpu-market/,2026-12-28
+XGPU Store,xgpu-store,A100 80GB,1.755,"prepaid hourly, per GPU on an 8x server, Omaha (1x from $1.82, Montreal)",https://xgpu.store/en/,2026-12-28
+XGPU Store,xgpu-store,L40,1.16,"prepaid hourly, 1x server, Des Moines",https://xgpu.store/en/,2026-12-28
+XGPU Store,xgpu-store,RTX 5090,0.755,"marketplace, lowest listed offer ($0.0236 per GB of VRAM per hour)",https://xgpu.store/gpu-market/,2026-12-28
+XGPU Store,xgpu-store,RTX A6000,0.69,"prepaid hourly, 1x server, Des Moines",https://xgpu.store/en/,2026-12-28
+XGPU Store,xgpu-store,RTX 4090,0.44,"marketplace, lowest listed offer ($0.0183 per GB of VRAM per hour)",https://xgpu.store/gpu-market/,2026-12-28
+EverXCloud,everxcloud,B300,9.9,"marketplace, lowest in-stock offer, per GPU on an 8x Premium server, Europe Central (tax included); no regular marketplace offer live, last listed at $7.70",https://everxcloud.ai/pricing.md,2026-12-28
+EverXCloud,everxcloud,RTX PRO 6000,1.29,"marketplace, lowest live offer, full GPU, Asia-Pacific (tax included); MIG slices from $0.45/hr",https://everxcloud.ai/pricing.md,2026-12-28
+Shadeform,shadeform,B300,9,"marketplace, lowest live offer (8x, Reykjavik)",https://shadeform.com/,2026-12-28
+Shadeform,shadeform,B200,10.12,"marketplace, lowest live offer (Verda, 1x, Helsinki)",https://shadeform.com/,2026-12-28
+Shadeform,shadeform,H200,4,"marketplace, lowest live offer (8x, Fukushima)",https://shadeform.com/,2026-12-28
+Shadeform,shadeform,H100 PCIe,2.7,"marketplace, lowest live offer (Hyperstack, 1x, Montreal)",https://shadeform.com/,2026-12-28
+Shadeform,shadeform,RTX PRO 6000,2.97,"marketplace, lowest live offer (Verda, 1x, Helsinki)",https://shadeform.com/,2026-12-28
+Shadeform,shadeform,L40S,1.5,"marketplace, lowest live offer (Crusoe, 2x)",https://shadeform.com/,2026-12-28
+Shadeform,shadeform,A100 80GB,1.35,"marketplace, lowest live offer, SXM4 (8x, Omaha)",https://shadeform.com/,2026-12-28
+Shadeform,shadeform,RTX 5090,1.15,"marketplace, lowest live offer (8x, Casper)",https://shadeform.com/,2026-12-28
+Hyperbolic,hyperbolic,B200,5.99,"marketplace, from (best supplier rate, refreshed weekly)",https://www.hyperbolic.ai/marketplace,2026-12-28
+Hyperbolic,hyperbolic,H200,3.99,"marketplace, from (best supplier rate, refreshed weekly)",https://www.hyperbolic.ai/marketplace,2026-12-28
+Hyperbolic,hyperbolic,H100 SXM,3.19,"marketplace, from (best supplier rate, refreshed weekly)",https://www.hyperbolic.ai/marketplace,2026-12-28
+Latitude.sh,latitude-sh,B300,8,"from, per GPU; $64/hr 8-GPU bare-metal server (g4.b300.large)",https://www.latitude.sh/pricing,2026-12-28
+Latitude.sh,latitude-sh,RTX PRO 6000,3,"from, per GPU; $24/hr 8-GPU bare-metal server",https://www.latitude.sh/pricing,2026-12-28
+Latitude.sh,latitude-sh,H100,1.68,"from, 1x GPU bare-metal server (g3.h100.small); form factor not stated",https://www.latitude.sh/pricing,2026-12-28
