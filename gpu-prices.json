@@ -1532,8 +1532,8 @@
       "provider": "EverXCloud",
       "provider_slug": "everxcloud",
       "gpu": "B300",
-      "usd_per_gpu_hour": 9.9,
-      "basis": "marketplace, lowest in-stock offer, per GPU on an 8x Premium server, Europe Central (tax included); no regular marketplace offer live, last listed at $7.70",
+      "usd_per_gpu_hour": 7.5,
+      "basis": "marketplace, lowest live offer, 8x server rented whole, Asia-Pacific (tax included); MIG slices from $2.00/hr; Premium 8x server from $12.55, US Central",
       "source_url": "https://everxcloud.ai/pricing.md",
       "checked": "2026-12-28"
     },
@@ -1541,7 +1541,7 @@
       "provider": "EverXCloud",
       "provider_slug": "everxcloud",
       "gpu": "RTX PRO 6000",
-      "usd_per_gpu_hour": 1.29,
+      "usd_per_gpu_hour": 1.77,
       "basis": "marketplace, lowest live offer, full GPU, Asia-Pacific (tax included); MIG slices from $0.45/hr",
       "source_url": "https://everxcloud.ai/pricing.md",
       "checked": "2026-12-28"

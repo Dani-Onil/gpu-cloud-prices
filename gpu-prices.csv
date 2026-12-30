@@ -168,8 +168,8 @@ XGPU Store,xgpu-store,L40,1.16,"prepaid hourly, 1x server, Des Moines",https://x
 XGPU Store,xgpu-store,RTX 5090,0.755,"marketplace, lowest listed offer ($0.0236 per GB of VRAM per hour)",https://xgpu.store/gpu-market/,2026-12-28
 XGPU Store,xgpu-store,RTX A6000,0.69,"prepaid hourly, 1x server, Des Moines",https://xgpu.store/en/,2026-12-28
 XGPU Store,xgpu-store,RTX 4090,0.44,"marketplace, lowest listed offer ($0.0183 per GB of VRAM per hour)",https://xgpu.store/gpu-market/,2026-12-28
-EverXCloud,everxcloud,B300,9.9,"marketplace, lowest in-stock offer, per GPU on an 8x Premium server, Europe Central (tax included); no regular marketplace offer live, last listed at $7.70",https://everxcloud.ai/pricing.md,2026-12-28
-EverXCloud,everxcloud,RTX PRO 6000,1.29,"marketplace, lowest live offer, full GPU, Asia-Pacific (tax included); MIG slices from $0.45/hr",https://everxcloud.ai/pricing.md,2026-12-28
+EverXCloud,everxcloud,B300,7.5,"marketplace, lowest live offer, 8x server rented whole, Asia-Pacific (tax included); MIG slices from $2.00/hr; Premium 8x server from $12.55, US Central",https://everxcloud.ai/pricing.md,2026-12-28
+EverXCloud,everxcloud,RTX PRO 6000,1.77,"marketplace, lowest live offer, full GPU, Asia-Pacific (tax included); MIG slices from $0.45/hr",https://everxcloud.ai/pricing.md,2026-12-28
 Shadeform,shadeform,B300,9,"marketplace, lowest live offer (8x, Reykjavik)",https://shadeform.com/,2026-12-28
 Shadeform,shadeform,B200,10.12,"marketplace, lowest live offer (Verda, 1x, Helsinki)",https://shadeform.com/,2026-12-28
 Shadeform,shadeform,H200,4,"marketplace, lowest live offer (8x, Fukushima)",https://shadeform.com/,2026-12-28
